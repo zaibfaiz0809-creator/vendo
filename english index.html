@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Circlo: buy, sell and rent between students</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, sans-serif; background: #f4f6fb; color: #172033; line-height: 1.6; }
+    header, footer { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between; padding: 16px 5%; background: #fff; }
+    a { color: #2740c9; text-decoration: none; }
+    .logo { font-size: 1.5rem; font-weight: 800; }
+    nav { display: flex; gap: 16px; }
+    input { padding: 10px; width: min(320px, 60vw); border: 1px solid #c8cede; border-radius: 8px; }
+    button, .btn { display: inline-block; padding: 10px 16px; border: 0; border-radius: 8px; background: #2740c9; color: #fff; cursor: pointer; }
+    main { padding: 0 5% 40px; }
+    section { margin-top: 40px; }
+    .hero h1 { font-size: clamp(1.8rem, 5vw, 3rem); line-height: 1.2; max-width: 18ch; }
+    .hero p { margin: 12px 0 20px; }
+    .categories { display: flex; flex-wrap: wrap; gap: 10px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 16px; margin-top: 16px; }
+    article { background: #fff; padding: 18px; border-radius: 12px; border: 1px solid #dde1ee; }
+    .price { font-size: 1.3rem; font-weight: 700; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo">Circlo</a>
+    <form role="search">
+      <input type="search" name="q" aria-label="Search listings" placeholder="Search books, cycles, calculators">
+      <button type="submit">Search</button>
+    </form>
+    <nav>
+      <a href="#listings">Browse</a>
+      <a href="#sell">Sell or rent</a>
+      <a href="#">Log in</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Buy, sell and rent with students across India</h1>
+      <p>Find what you need for college, or pass on what you no longer use.</p>
+      <a href="#listings" class="btn">Browse listings</a>
+    </section>
+
+    <section>
+      <h2>Categories</h2>
+      <div class="categories">
+        <button type="button">Books</button>
+        <button type="button">Electronics</button>
+        <button type="button">Cycles</button>
+        <button type="button">Hostel essentials</button>
+      </div>
+    </section>
+
+    <section id="listings">
+      <h2>Recent listings</h2>
+      <div class="grid">
+        <article>
+          <h3>Scientific calculator</h3>
+          <p class="price">₹600</p>
+          <p>For sale, VIT Vellore</p>
+          <a href="#">View listing</a>
+        </article>
+        <article>
+          <h3>Bicycle</h3>
+          <p class="price">₹500 per month</p>
+          <p>For rent, VIT Vellore</p>
+          <a href="#">View listing</a>
+        </article>
+        <article>
+          <h3>Data structures textbook</h3>
+          <p class="price">₹250</p>
+          <p>For sale, VIT Vellore</p>
+          <a href="#">View listing</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="sell">
+      <h2>Have something to sell or rent out?</h2>
+      <p><a href="#" class="btn">Post a listing</a></p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Circlo</p>
+    <a href="#">Contact</a>
+  </footer>
+
+</body>
+</html>
