@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Scientific calculator | Circlo</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: system-ui, sans-serif; background: #f4f6fb; color: #172033; line-height: 1.6; }
+    header { display: flex; justify-content: space-between; padding: 16px 5%; background: #fff; }
+    a { color: #2740c9; text-decoration: none; }
+    main { max-width: 900px; margin: 0 auto; padding: 32px 20px; }
+    .item { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 28px; margin-top: 20px; }
+    .photo { display: grid; place-items: center; min-height: 300px; background: #dde1ee; border-radius: 12px; }
+    .price { font-size: 1.8rem; font-weight: 700; }
+    h2 { margin: 20px 0 6px; font-size: 1.1rem; }
+    .btn { display: inline-block; margin-top: 24px; padding: 12px 18px; border-radius: 8px; background: #2740c9; color: #fff; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <a href="index.html"><strong>Circlo</strong></a>
+    <a href="sell.html">Sell or rent</a>
+  </header>
+
+  <main>
+    <a href="index.html#listings">Back to listings</a>
+
+    <div class="item">
+      <div class="photo">Item photo</div>
+
+      <div>
+        <h1>Scientific calculator</h1>
+        <p class="price">₹600</p>
+        <p>For sale</p>
+
+        <h2>Description</h2>
+        <p>Used for two semesters. All buttons work.</p>
+
+        <h2>Seller</h2>
+        <p>Student at VIT Vellore</p>
+
+        <a href="login.html" class="btn">Contact seller</a>
+      </div>
+    </div>
+  </main>
+
+</body>
+</html>
