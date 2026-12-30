@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Circlo: buy, sell and rent between students</title>
+</head>
+<body>
+
+  <header>
+    <a href="/">Circlo</a>
+    <form role="search">
+      <label for="q">Search listings</label>
+      <input type="search" id="q" name="q" placeholder="Search books, cycles, calculators">
+      <button type="submit">Search</button>
+    </form>
+    <nav aria-label="Main">
+      <a href="#listings">Browse</a>
+      <a href="#sell">Sell or rent</a>
+      <a href="#login">Log in</a>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-labelledby="hero-title">
+      <h1 id="hero-title">Buy, sell and rent with students across India</h1>
+      <p>Find what you need for college, or pass on what you no longer use.</p>
+      <a href="#listings">Browse listings</a>
+    </section>
+
+    <section aria-labelledby="category-title">
+      <h2 id="category-title">Categories</h2>
+      <ul>
+        <li><button type="button">Books</button></li>
+        <li><button type="button">Electronics</button></li>
+        <li><button type="button">Cycles</button></li>
+        <li><button type="button">Hostel essentials</button></li>
+      </ul>
+    </section>
+
+    <section id="listings" aria-labelledby="listings-title">
+      <h2 id="listings-title">Recent listings</h2>
+
+      <!-- Repeat this article for each listing -->
+      <article>
+        <img src="calculator.jpg" alt="Scientific calculator">
+        <h3>Scientific calculator</h3>
+        <p>₹600</p>
+        <p>For sale</p>
+        <p>VIT Vellore, Vellore</p>
+        <a href="#">View listing</a>
+      </article>
+    </section>
+
+    <section id="sell" aria-labelledby="sell-title">
+      <h2 id="sell-title">Have something to sell or rent out?</h2>
+      <a href="#">Post a listing</a>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Circlo</p>
+    <a href="#">About</a>
+    <a href="#">Safety tips</a>
+    <a href="#">Contact</a>
+  </footer>
+
+</body>
+</html>
